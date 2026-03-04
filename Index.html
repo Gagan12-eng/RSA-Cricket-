@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSA Cricket Tournament 2026</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    color: white;
+    text-align: center;
+}
+
+header {
+    background: orange;
+    padding: 20px;
+    color: black;
+}
+
+h1 {
+    margin: 0;
+}
+
+section {
+    padding: 30px 20px;
+}
+
+.prize-box {
+    background: #1e293b;
+    margin: 15px auto;
+    padding: 20px;
+    width: 90%;
+    border-radius: 10px;
+}
+
+input {
+    display: block;
+    margin: 12px auto;
+    padding: 12px;
+    width: 85%;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 30px;
+    background: orange;
+    border: none;
+    font-weight: bold;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: gold;
+}
+
+footer {
+    background: black;
+    padding: 15px;
+    font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>🏏 RSA Cricket Tournament 2026</h1>
+    <p>📅 5 April 2026 | 💰 Entry Fee ₹5000</p>
+</header>
+
+<section>
+    <div class="prize-box">
+        <h2>🏆 Prize Pool</h2>
+        <p>🥇 Winner – ₹15000</p>
+        <p>🥈 Runner – ₹10000</p>
+    </div>
+</section>
+
+<section>
+    <h2>📝 Team Registration</h2>
+    <form id="registrationForm">
+        <input type="text" id="team" placeholder="Team Name" required>
+        <input type="text" id="captain" placeholder="Captain Name" required>
+        <input type="tel" id="phone" placeholder="Phone Number" required>
+        <button type="submit">Register Team</button>
+    </form>
+    <p id="successMsg" style="color:lightgreen;"></p>
+</section>
+
+<section>
+    <div class="prize-box">
+        <h2>📜 Tournament Rules</h2>
+        <p>✔ All matches Knockout</p>
+        <p>✔ 5 Overs Per Side</p>
+        <p>✔ Umpire Decision Final</p>
+        <p>✔ Box Cricket Rules Apply</p>
+    </div>
+</section>
+
+<footer>
+    📩 DM for Enquiry | Organized by RSA Cricket
+</footer>
+
+<script>
+document.getElementById("registrationForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    document.getElementById("successMsg").innerText =
+    "✅ Team Registered Successfully! We will contact you soon.";
+
+    document.getElementById("registrationForm").reset();
+});
+</script>
+
+</body>
+</html>
